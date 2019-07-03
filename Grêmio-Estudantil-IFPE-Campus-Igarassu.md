@@ -26,7 +26,7 @@ Alunos: Alex, Ana Beatriz, Guilherme Gomes, Lucas Felinto, Tiago José, Viníciu
 
 Professor: Alexandre Strapação;
 
-Turma/Turno: 2 Período Manhã;
+Turma/Turno: IPI 2 Período/Manhã;
 
 
 
