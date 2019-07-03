@@ -8,7 +8,7 @@
 
   **Funcionalidades** 
 
- **Notícias sobre o grêmio:** São notícias atualizadas do grêmio estudantil e do IFPE campus Igarassu, ao todo conta como palestras, avisos entre outros.
+ **Notícias sobre o grêmio:** São notícias atualizadas do grêmio estudantil e do IFPE Campus Igarassu, ao todo conta como palestras, avisos entre outros.
 
 **Galeria de Fotos:** É uma área voltada para os alunos, esta parte tem as fotos dos eventos que acontecem no campus. 
 
